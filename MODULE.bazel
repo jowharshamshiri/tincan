@@ -9,6 +9,6 @@ local_path_override(
     path = ".rack/toolchain/rattle",
 )
 
-bazel_dep(name = "can.buzztail", version = "0.2.23", repo_name = "buzztail")
-bazel_dep(name = "can.hexbite", version = "0.3.28", repo_name = "hexbite")
-# rack-generated sha256:362ae68a7c8fb09144d6f3a0f5dff0963ec18f52434acb37170f0463195627ef
+bazel_dep(name = "can.buzztail", version = "0.3.28", repo_name = "buzztail")
+bazel_dep(name = "can.hexbite", version = "0.4.33", repo_name = "hexbite")
+# rack-generated sha256:46f0edb4f85cb32b5d200f14dd9e22d3d8904cb38fa4f443236bb0d5ebdddbdd
