@@ -9,3 +9,6 @@ pub from Rattle.tincan.specs.Packet use
 
 -- What the model gives: a frame decodes to its payload, and one with any other checksum is refused.
 pub mod Lemmas
+
+-- What the functions may do beside giving their results.
+pub mod Allows

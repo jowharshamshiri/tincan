@@ -26,6 +26,8 @@ reads a digit.
 - `lemmas/Frames.antt`: the frame of a payload of at most 65536 bytes decodes to that payload
   (`frame-decodes`), and a frame of that payload whose checksum digits spell any other 32-bit value
   decodes to `InvalidChecksum` (`wrong-checksum`).
+- Every function does nothing beside giving its result but allocate (`specs/Allows.antt`), so a crate
+  that proves such a limit of itself can call them.
 
 The CRC detects accidental changes only: a frame is not authenticated. Every proof was checked by
 the Rattle toolchain 0.3.58, under the trust assumptions of that toolchain's proof report.

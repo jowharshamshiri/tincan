@@ -8,5 +8,5 @@ homepage = "https://github.com/jowharshamshiri/tincan"
 license = "Apache-2.0"
 
 [dependencies]
-buzztail = "0.2.23"
-hexbite = "0.3.28"
+buzztail = "0.3.28"
+hexbite = "0.4.33"
