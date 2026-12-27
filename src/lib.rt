@@ -8,7 +8,7 @@
 //! payload, and that a frame whose checksum is any other is refused as `InvalidChecksum`. A CRC
 //! detects accidental changes only: it authenticates nothing.
 
-#![targets("x86_64-linux")]
+#![targets("x86_64-linux", "aarch64-macos")]
 
 /// The most bytes a frame carries.
 pub const MAX_BYTES: usize = 65536;

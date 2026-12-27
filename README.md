@@ -36,5 +36,5 @@ reads a digit.
   that proves such a limit of itself can call them.
 
 The CRC detects accidental changes only: a frame is not authenticated. Every proof was checked by
-the Rattle toolchain 0.3.58, under the trust assumptions of that toolchain's proof report.
+the Rattle toolchain 0.27.376, under the trust assumptions of that toolchain's proof report.
 This is not a production-safety guarantee.

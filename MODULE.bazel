@@ -3,12 +3,12 @@
 
 module(name = "can.tincan")
 
-bazel_dep(name = "rattle", version = "0.3.58")
+bazel_dep(name = "rattle", version = "0.27.376")
 local_path_override(
     module_name = "rattle",
     path = ".rack/toolchain/rattle",
 )
 
-bazel_dep(name = "can.buzztail", version = "0.3.28", repo_name = "buzztail")
-bazel_dep(name = "can.hexbite", version = "0.4.33", repo_name = "hexbite")
-# rack-generated sha256:46f0edb4f85cb32b5d200f14dd9e22d3d8904cb38fa4f443236bb0d5ebdddbdd
+bazel_dep(name = "can.buzztail", version = "0.5.37", repo_name = "buzztail")
+bazel_dep(name = "can.hexbite", version = "0.6.42", repo_name = "hexbite")
+# rack-generated sha256:6de718dda2932118c018caa42f43e62d4f7f459a256255a8bfbd12fbc9db443c

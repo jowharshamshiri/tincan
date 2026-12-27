@@ -2,11 +2,11 @@ schema = 1
 name = "tincan"
 kind = "lib"
 version = "{{ project.version }}"
-toolchain = "0.3.58"
+toolchain = "0.27.376"
 description = "Packet frames for byte payloads: lowercase hex, ':' and an eight-digit CRC-32, proved to round-trip and to refuse any other checksum"
 homepage = "https://github.com/jowharshamshiri/tincan"
 license = "Apache-2.0"
 
 [dependencies]
-buzztail = "0.3.28"
-hexbite = "0.4.33"
+buzztail = "0.5.37"
+hexbite = "0.6.42"
