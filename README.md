@@ -3,6 +3,12 @@
 Frames for byte payloads, written in Rattle on [hexbite](https://github.com/jowharshamshiri/hexbite)
 and [buzztail](https://github.com/jowharshamshiri/buzztail).
 
+Add it to a [rack](https://rattlerack.com) project:
+
+```sh
+rack add tincan
+```
+
 ```rattle
 pub fn encode(bytes: &[u8]) -> Result<String, PacketError>
 pub fn decode(frame: &str) -> Result<Vec<u8>, PacketError>
